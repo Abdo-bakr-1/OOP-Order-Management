@@ -1,0 +1,39 @@
+# Build / artifact files
+*.class
+*.jar
+*.war
+*.ear
+
+# IDEs and editors
+/.idea/
+*.iml
+*.ipr
+*.iws
+*.log
+*.swp
+*.swo
+*.bak
+*~
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other
+/out/
+/bin/
+/build/
+/.gradle/
+/.settings/
+
+target/
+/release/
+/.classpath
+/.project
+# Maven
+log/
+
+# Ignore test runners (if any present by mistake)
+VerifyTmp.java
+VerifyTmp.class
